@@ -1,1 +1,2 @@
-g=require('fs').readdirSync(process.env.MAKEFUN_INPUT_DIR)[0],require('fs').writeFileSync(process.env.MAKEFUN_OUTPUT_DIR+'/'+g.replace(/in$/,'out'),require('fs').readFileSync(process.env.MAKEFUN_INPUT_DIR+'/'+g,'utf8').replace(/\d+\n|(.)\1*/g,(a,c)=>c?a.length+c:''))
+g=require('fs').readdirSync(process.env.MAKEFUN_INPUT_DIR)[0]
+require('fs').writeFileSync(process.env.MAKEFUN_OUTPUT_DIR+'/'+g.replace(/in$/,'out'),require('fs').readFileSync(process.env.MAKEFUN_INPUT_DIR+'/'+g,'utf8').replace(/\d+\n|(.)\1*/g,(a,d)=>d?a.length+d:''))
